@@ -1,0 +1,6 @@
+{
+  "name": "Campus Sync",
+  "description": "An offline-first academic inbox and student productivity dashboard for organizing college messages, deadlines, assignments, exams, circulars, and holidays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
